@@ -1,7 +1,7 @@
 # Cifrado Cesar
 
 ## ¿Qué es el Cifrado Cesar?
-El Cifrado Cesar es una técnica de encriptación que, dada una cadena de caracteres, desplaza dentro del alfabeto `N` veces a la derecha cada una de las letras que la componen. Considerando esto, el Cifrado Cesar hace parte de una sub-familia de técnicas llamada "Técnicas de Sustitución."
+El Cifrado Cesar es una técnica de encriptación que, dada una cadena de caracteres, desplaza dentro del alfabeto `N` veces a la derecha cada una de las letras que la componen. Considerando esto, el Cifrado Cesar hace parte de una sub-familia de técnicas llamada "Técnicas de Sustitución." [^1].
 
 ## ¿Cómo funciona el Cifrado Cesar?
 El encripado y desencriptado mediante el Cifrado Cesar se puede entender mediante una función así:
@@ -12,7 +12,7 @@ El encripado y desencriptado mediante el Cifrado Cesar se puede entender mediant
 donde `L` es una letra del alfabeto y `N` es el número de posiciones que se desea desplazar.
 
 ### ¿Cómo lo implementamos en código?
-Para poder implementar en código el Cifrado Cesar debemos usar el código ASCII, que representa algunos signos y caracteres en mayúscula y minúsculas del alfabeto inglés como números enteros ordinales. Para pasar cada caracter a su respectivo número usamos la función `ord()` y el proceso inverso lo hacemos con la función `chr()`.
+Para poder implementar en código el Cifrado Cesar debemos usar el código ASCII[^2], que representa algunos signos y caracteres en mayúscula y minúsculas del alfabeto inglés como números enteros ordinales. Para pasar cada caracter a su respectivo número usamos la función `ord()` y el proceso inverso lo hacemos con la función `chr()`.
 
 Es importante considerar que el alfabeto en mayúscula empieza por `ord('A') = 65` y el alfabeto en minúscula empieza por `ord('a') = 97`
 
@@ -79,3 +79,6 @@ Para hacer los ejemplos de ejecución vamos a usar el estándar ROT13 (Rotate by
 - Imagen de Ejecución:
     
     ![Ejemplo 5](Ejemplos/Ejemplo5.png)
+
+[^1]: Wickramasinghe, S. (2024, 3 de septiembre). [The Caesar Cipher, Explained](https://splunk.com). Splunk Blogs.
+[^2]: IBM. (2025, 15 de diciembre). [Otros caracteres ASCII](https://ibm.com). Documentación de IBM.
