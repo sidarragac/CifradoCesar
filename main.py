@@ -1,11 +1,15 @@
+upper_case_ceasar = lambda char, key: chr((ord(char) - ord('A') + key) % 26 + ord('A'))
+
+lower_case_caesar = lambda char, key: chr((ord(char) - ord('a') + key) % 26 + ord('a'))
+
 def ceasar_cipher(text: str, key: int) -> str:
     result = ""
     for char in text:
         if char.isalpha():
             if char.islower():
-                result += chr((ord(char) - ord('a') + key) % 26 + ord('a'))
+                result += lower_case_caesar(char, key)
             else:
-                result += chr((ord(char) - ord('A') + key) % 26 + ord('A'))
+                result += upper_case_ceasar(char, key)
         else:
             result += char
     return result
@@ -16,9 +20,9 @@ def ceasar_descipher(text: str, key: int) -> str:
     for char in text:
         if char.isalpha():
             if char.islower():
-                result += chr((ord(char) - ord('a') + key) % 26 + ord('a'))
+                result += lower_case_caesar(char, key)
             else:
-                result += chr((ord(char) - ord('A') + key) % 26 + ord('A'))
+                result += upper_case_ceasar(char, key)
         else:
             result += char
     return result
