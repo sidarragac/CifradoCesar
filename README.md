@@ -80,5 +80,5 @@ Para hacer los ejemplos de ejecución vamos a usar el estándar ROT13 (Rotate by
     
     ![Ejemplo 5](Ejemplos/Ejemplo5.png)
 
-[^1]: Wickramasinghe, S. (2024, 3 de septiembre). [The Caesar Cipher, Explained](https://splunk.com). Splunk Blogs.
-[^2]: IBM. (2025, 15 de diciembre). [Otros caracteres ASCII](https://ibm.com). Documentación de IBM.
+[^1]: Wickramasinghe, S. (2024, 3 de septiembre). [The Caesar Cipher, Explained](https://www.splunk.com/en_us/blog/learn/caesar-cipher.html). Splunk Blogs.
+[^2]: IBM. (2025, 15 de diciembre). [Otros caracteres ASCII](https://www.ibm.com/docs/es/aix/7.2.0?topic=characters-other-ascii). Documentación de IBM.
